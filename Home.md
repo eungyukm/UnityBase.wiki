@@ -4,4 +4,5 @@
 02. Vector의 덧셈 뺄셈
 03. 메서드
 04. 클래스 및 접근 지정자
-05. Instantiate
+05. Instantiate   
+06. 시네머신
